@@ -1,5 +1,5 @@
 [build]
-command = "python -m pip install --upgrade pip && python -m pip install \"zensical>=0.1.1\" && python -m zensical build --clean"
+command = "python -m pip install --upgrade pip && python -m pip install \"zensical>=0.1.4\" && python -m zensical build --clean"
 publish = "site"
 
 [build.environment]

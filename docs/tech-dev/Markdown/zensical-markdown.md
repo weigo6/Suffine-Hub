@@ -5,7 +5,6 @@ tags:
   - Zensical
 icon: material/book-open-page-variant-outline
 comments: true
-status: new
 ---
 
 # 在 Zensical 中高效写作：Markdown 高级语法完全指南

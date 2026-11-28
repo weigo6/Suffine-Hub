@@ -5,7 +5,6 @@ tags:
   - Git
 icon: lucide/git-merge
 comments: true
-status: new
 ---
 
 # Git网络代理设置教程

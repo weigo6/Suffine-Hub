@@ -5,7 +5,6 @@ tags:
   - 环境科学
 icon: material/molecule-co2
 comments: true
-status: new
 ---
 
 # 从前驱体重构到真实烟气验证：生物质衍生多孔碳用于燃烧后 CO₂ 捕集的多尺度设计策略

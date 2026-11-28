@@ -19,19 +19,15 @@
 }
 
 /* 目录缩进参考线：仅绘制在子级导航，保留主题原有的列表缩进 */
+/* 用背景绘制子目录缩进线，保留主题的滚动定位 */
 nav.md-nav--secondary .md-nav {
-  position: relative;
-}
-
-nav.md-nav--secondary .md-nav::before {
-  content: "";
-  position: absolute;
-  inset-block: 0;
-  /* Modern 主题父标题文字起点：链接外边距 0.2rem + 内边距 0.6rem */
-  inset-inline-start: 0.8rem;
-  width: 1px;
-  background-color: rgba(176, 180, 186, 0.4);
-  pointer-events: none;
+  background-image: linear-gradient(
+    rgba(176, 180, 186, 0.4),
+    rgba(176, 180, 186, 0.4)
+  );
+  background-position: left 0.8rem top;
+  background-size: 1px 100%;
+  background-repeat: no-repeat;
 }
 
 /* 移除链接下划线 */

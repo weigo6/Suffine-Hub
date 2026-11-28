@@ -6,7 +6,6 @@ tags:
   - PLC
 icon: material/cogs
 comments: true
-status: new
 ---
 
 # PLC综合实训课程设计

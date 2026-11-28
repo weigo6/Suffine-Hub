@@ -5,7 +5,6 @@ tags:
   - STM32
 icon: material/waveform
 comments: true
-status: new
 ---
 
 # 基于STM32的便携式信号采集设备研究

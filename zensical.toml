@@ -137,6 +137,27 @@ separator = '[\s\-\.]+'  # 中文优化：'[\s\u200b\-]'
 # 标签插件配置
 [project.plugins.tags]
 
+# Git 日期插件
+# 文章的创建日期和最后更新日期取自 Git 提交历史
+[project.plugins.git-revision-date-localized]
+timezone = "Asia/Shanghai"
+enable_creation_date = true
+exclude = [
+    "index.md",
+    "SUMMARY.md",
+    "basic/*.md",
+    "college-study/index.md",
+    "college-study/Kaoyan/index.md",
+    "college-study/RailSig/index.md",
+    "college-study/STEM/index.md",
+    "tech-dev/index.md",
+    "tech-dev/Embedded/index.md",
+    "tech-dev/Markdown/index.md",
+    "tech-dev/Software/index.md",
+    "tech-dev/Tools/index.md",
+    "tech-dev/WebDev/index.md",
+]
+
 # glightbox插件配置
 [project.plugins.glightbox]
 
