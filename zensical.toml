@@ -158,6 +158,25 @@ exclude = [
     "tech-dev/WebDev/index.md",
 ]
 
+# Git 作者插件
+[project.plugins.git-authors]
+enabled_on_serve = true
+exclude = [
+    "index.md",
+    "SUMMARY.md",
+    "basic/*.md",
+    "college-study/index.md",
+    "college-study/Kaoyan/index.md",
+    "college-study/RailSig/index.md",
+    "college-study/STEM/index.md",
+    "tech-dev/index.md",
+    "tech-dev/Embedded/index.md",
+    "tech-dev/Markdown/index.md",
+    "tech-dev/Software/index.md",
+    "tech-dev/Tools/index.md",
+    "tech-dev/WebDev/index.md",
+]
+
 # glightbox插件配置
 [project.plugins.glightbox]
 

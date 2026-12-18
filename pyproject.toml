@@ -1,9 +1,9 @@
 [project]
 name = "suffine-hub"
-version = "0.4.3"
+version = "0.4.4"
 description = "Suffine Hub Website"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "zensical>=0.1.4",
+    "zensical>=0.1.5",
 ]

@@ -38,5 +38,5 @@ nav.md-nav--secondary .md-nav {
 /* 表格居中样式 */
 .md-typeset__scrollwrap {
   display: flex;
-  justify-content: center;
+  justify-content: safe center;
 }

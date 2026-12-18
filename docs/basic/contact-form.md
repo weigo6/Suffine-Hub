@@ -240,7 +240,7 @@ hide:
     const msg = document.getElementById('statusMsg');
     const originalBtnContent = btn.innerHTML;
     
-    const WORKER_URL = "https://form.9420000.xyz";
+    const WORKER_URL = "https://form.009420.xyz";
 
     const formData = {
       subject: document.getElementById('subject').value,
