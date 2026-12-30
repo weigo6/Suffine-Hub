@@ -26,15 +26,9 @@ hide:
 
 /* 基础容器 */
 .home-container {
-    max-width: 920px;
+    max-width: 46rem;
     margin: 0 auto;
     padding: 0 1rem;
-}
-
-@media screen and (min-width: 2000px) {
-    .home-container {
-        max-width: 950px;
-    }
 }
 
 /* 英雄区 */

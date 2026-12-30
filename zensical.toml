@@ -130,6 +130,29 @@ nav_file = "SUMMARY.md"
 # 博客插件配置
 [project.plugins.blog]
 
+# 站点 RSS 插件配置，排除目录索引、导航及站点功能页
+[project.plugins.rss]
+categories = ["tags"]
+length = 100
+match_path = '''(?x)^(
+    basic/friendly-links-guide                      # 站务页中仅收录友链申请指南
+  | (blog/posts|college-study|sci|tech-dev)         # 收录文章的目录
+    /([^/]+/)*                                     # 允许任意层级的子目录
+    (
+        [^/]{1,4} | [^/]{6,}                       # 不含扩展名的文件名长度不等于 5
+      # Rust 正则不支持负向前瞻。长度为 5 时，按首个不同的字符排除 index。
+      | [^i/][^/]{4}
+      | i[^n/][^/]{3}
+      | in[^d/][^/]{2}
+      | ind[^e/][^/]
+      | inde[^x/]
+    )
+)\.md$'''
+
+[project.plugins.rss.date_from_meta]
+as_creation = "git"
+as_update = "git"
+
 # 搜索插件配置
 [project.plugins.search]
 separator = '[\s\-\.]+'  # 中文优化：'[\s\u200b\-]'

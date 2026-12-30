@@ -10,11 +10,14 @@
     letter-spacing: 2px;  
 }
 
-/* 720px以下屏幕，页脚社交图标强制换行并左对齐 */
-@media screen and (max-width: 720px) {
-  .md-footer-meta__inner .md-social {
-    width: 100%;
-    justify-content: flex-start;
+@media screen and (max-width: 960px) {
+  /* 移动端面包屑和页面标题的顶部间距与 Material for MkDocs 保持一致 */
+  .md-path {
+    margin-top: 0;
+  }
+
+  .md-content__inner{
+    padding-top: 0.6rem;
   }
 }
 

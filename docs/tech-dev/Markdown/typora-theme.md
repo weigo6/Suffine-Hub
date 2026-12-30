@@ -1,5 +1,6 @@
 ---
 title: Typora 主题记录
+description: 写技术笔记、排版课程论文或在夜间写作时，如何挑选 Typora 主题？文章比较五款原生主题和五组第三方主题的配色与排版，并记录第三方主题的项目地址、安装版本和样式文件。
 tags:
   - Markdown
   - Typora

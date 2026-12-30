@@ -78,6 +78,7 @@
     - 政治与经济学
         - [自由支配时间即财富：马克思时间正义观视域下的当代“时间贫困”批判](sci/自由支配时间即财富.md)
         - [论“两个结合”引领马克思主义中国化时代化的深层逻辑与实践进路](sci/两个结合与马克思主义中国化时代化.md)
+- [RSS 订阅](basic/rss.md)
 - [留言板](basic/guest-board.md)
 - [归档](basic/tags.md)
 - 友链
@@ -88,4 +89,3 @@
     - [Blog](blog/index.md)
 - [导航站](https://nav.sufine.top)
 - [音乐台](https://music.sufine.top)
-- [笔记本](https://009420.xyz)

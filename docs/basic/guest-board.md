@@ -70,10 +70,10 @@ comments: false
 /* --- 1. 基础布局 --- */
 .md-content__button { display: none !important; }
 .pure-excerpt-container {
-    max-width: 800px;
+    max-width: 40rem;
     margin: 1rem auto 2rem auto;
     text-align: center;
-    padding: 0 20px;
+    padding: 0 1rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -248,13 +248,13 @@ comments: false
 
 /* 评论区最大宽度限制 */
 .guestbook-comments-wrapper {
-    max-width: 650px;
+    max-width: 32.5rem;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 1rem;
 }
 
 @media screen and (max-width: 768px) {
-    .pure-h1-title { font-size: 1rem !important; }
+    .md-typeset .pure-h1-title { font-size: 1rem !important; }
     .pure-main-text { font-size: 1.4rem; }
     .pure-quote-mark { font-size: 5rem; }
     .pure-quote-mark.left { left: -10px; }
