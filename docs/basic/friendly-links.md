@@ -11,11 +11,11 @@ comments: true
 ---
 
 <style>
-  /* 卡片网格容器：自适应列数，最小 300px */
+  /* 卡片网格容器：与首页卡片网格保持相同间距 */
   .friend-links-block-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 10px;
     margin: 1.25em 0 0;
     width: 100%;
     box-sizing: border-box;
@@ -25,28 +25,20 @@ comments: true
   .friend-card-block {
     display: flex;
     align-items: center;
-    padding: 18px;
-    border-radius: 10px;
-    text-decoration: none !important;
-    cursor: pointer;
-
-    /* 显示外边框：默认边框色 */
-    border: 1px solid var(--md-default-fg-color--lightest);
-    background-color: var(--md-default-bg-color);
-
-    /* 动效 */
-    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-    position: relative;
-    z-index: 1;
     min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 12px;
+    background-color: var(--md-default-bg-color);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    text-decoration: none !important;
+    transition: transform 0.4s ease-out, border-color 0.25s ease, box-shadow 0.25s ease;
   }
 
-  /* 悬停效果 */
   .friend-card-block:hover {
     transform: translateY(-2px) scale(1.01);
     border-color: var(--md-primary-fg-color);
-    box-shadow: 0 6px 20px -6px rgba(0, 0, 0, 0.15);
-    z-index: 1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
 
   /* 暗色模式适配 */
@@ -59,12 +51,12 @@ comments: true
     width: 64px;
     height: 64px;
     border-radius: 50%;
-    margin-right: 20px;
+    margin-right: 16px;
     object-fit: cover;
     flex-shrink: 0;
     background-color: var(--md-default-fg-color--lighter);
-    transition: transform 0.4s ease;
     box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
   }
 
   .friend-card-block:hover .ava {
@@ -112,7 +104,7 @@ comments: true
   /* 中小屏：保留自动分列，仅适度收紧卡片留白 */
   @media screen and (max-width: 768px) {
     .friend-links-block-grid {
-      gap: 14px;
+      gap: 0.6rem;
       margin-top: 1em;
     }
 
@@ -138,10 +130,6 @@ comments: true
 
   /* 小屏手机：进一步压缩间距，避免视觉过空 */
   @media screen and (max-width: 480px) {
-    .friend-links-block-grid {
-      gap: 12px;
-    }
-
     .friend-card-block {
       padding: 13px 14px;
     }
@@ -180,14 +168,6 @@ comments: true
     </div>
   </a>
 
-  <a class="friend-card-block" href="https://www.pearworld.online/" target="_blank" rel="noopener">
-    <img class="ava off-glb" src="https://www.pearworld.online/images/avatar.jpg" loading="lazy" alt="PearWorld_Hub" />
-    <div class="block-content">
-      <div class="title">PearWorld_Hub</div>
-      <div class="desc">分享日常科研、学习、运动</div>
-    </div>
-  </a>
-
   <a class="friend-card-block" href="https://blog.mxdyeah.com" target="_blank" rel="noopener">
     <img class="ava off-glb" src="https://res.mxdyeah.com/favicon.webp" loading="lazy" alt="mxd's Blog" />
     <div class="block-content">
@@ -217,6 +197,38 @@ comments: true
     <div class="block-content">
       <div class="title">春雪(Syskuku's Blog)</div>
       <div class="desc">雪落有声，思绪成文。</div>
+    </div>
+  </a>
+
+  <a class="friend-card-block" href="https://blog.sfkm.me" target="_blank" rel="noopener">
+    <img class="ava off-glb" src="https://blog.sfkm.me/avatar.png" loading="lazy" alt="Snowykami 的空间站" />
+    <div class="block-content">
+      <div class="title">Snowykami 的空间站</div>
+      <div class="desc">写东西和记录的地方</div>
+    </div>
+  </a>
+
+  <a class="friend-card-block" href="http://rainzt.cn" target="_blank" rel="noopener">
+    <img class="ava off-glb" src="https://rainzt.cn/zzty.png" loading="lazy" alt="朝朝听雨" />
+    <div class="block-content">
+      <div class="title">朝朝听雨</div>
+      <div class="desc">物物而不物于物，念念而不念于念</div>
+    </div>
+  </a>
+
+  <a class="friend-card-block" href="https://liwanr.com" target="_blank" rel="noopener">
+    <img class="ava off-glb" src="https://liwanr.com/assets/avatar.webp" loading="lazy" alt="liWanr" />
+    <div class="block-content">
+      <div class="title">liWanr</div>
+      <div class="desc">Every nobody is Somebody.</div>
+    </div>
+  </a>
+
+  <a class="friend-card-block" href="https://shenwy.com" target="_blank" rel="noopener">
+    <img class="ava off-glb" src="https://shenwy.com/assets/logo.png" loading="lazy" alt="维燕的数字花园" />
+    <div class="block-content">
+      <div class="title">维燕的数字花园</div>
+      <div class="desc">BioIT 爱好者，沉淀生活，记录点滴。</div>
     </div>
   </a>
 
